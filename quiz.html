@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div class="app">
+
+        <div class="title" id="title">Title Goes Here</div> <!-- Here course title goes-->
+        <div class="time-score">
+            <div id="timer">100</div> <!-- Initial Timer start-->
+            <div id="score">Score: <span class="number">0</span> </div> <!-- Score view-->
+        </div>
+        <div class="quiz">
+            
+            <fieldset>
+                <legend id="ques">1/10</legend> <!-- Current Question number-->
+            <h1 id="question">Question goes here</h1>  <!-- Question -->
+            </fieldset>
+
+            <div id="answer-buttons">  <!-- Ansers/Options-->
+                <button class="btn">Answer 1</button>
+                <button class="btn">Answer 2</button>
+                <button class="btn">Answer 3</button>
+                <button class="btn">Answer 4</button>
+            </div>
+            <botton id="next-btn">Next</botton>
+            
+    </div>
+    </div>
+
+    <script src="./script.js"></script> <!-- Importing script.js file-->
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style2.css">
+</head>
+<body>
+    <main>
+        <div class="layout">
+            <div class="container">
+                <!-- User interaction form is created and send to quiz page -->
+                <form id="quizForm" action="quiz.html" method="GET">
+                <div class="user"> <!-- Testbook logo-->
+                    <div class="img-container">
+                        <img src="./testbook-modified.png" alt="testbook logo" width="100px">
+                    </div>
+
+                    <!-- Enter name by the user and enter button is given-->
+                    <div class="user-info">
+                        <h1>Hello User!</h1>
+                        <h3>Enter your name to continue the Quiz.</h3>
+                        <div class="user-name">
+                            <input type="text" id="username" name="username" placeholder="ENTER YOUR NAME" required>
+                            <label for="username"></label><br>
+                            <button type="submit">ENTER</button>
+                        </div>
+                        <h3 style="color:rgba(141, 144, 144, 0.688); font-weight:normal;border-bottom: solid 1px #bcb9b9;">You'll have 10 seconds to answer each questions</h3>
+                        
+                    </div>
+                </div>
+                <!-- Choosing the category by the user-->
+                <div class="category">
+                    <h1>Select Category</h1>
+                    <div class="categories">
+                        <button type="button" id="course1" value="pipes" onclick="whatCourse(course1);">Pipes And Cisterns</button>
+                        <button type="button" id="course2" value="probability" onclick="whatCourse(course2);">Probability</button>
+                        <button type="button" id="course3" value="ages" onclick="whatCourse(course3);">Problem On Ages</button>
+                        <button type="button" id="course4" value="profitloss" onclick="whatCourse(course4);">Profit And Loss</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+        </div>
+    </main>
+
+    <script type="text/javascript">
+        // Whenever window is loaded this runs
+        window.onload = function() {
+        
+        // Check for LocalStorage support.
+        if (localStorage) { 
+
+        // Add an event listener for form submissions
+        document.getElementById('quizForm').addEventListener('submit', function() {
+        // Get the value of the name field.
+        var name = document.getElementById('username').value;
+        // Save the name in localStorage.
+        localStorage.setItem('name', name); // Store name in localStorage
+        
+          });
+
+        }
+    
+    }
+    
+    // Choose course the user has choosen based on that data is processed and send to quiz page javascript
+    function whatCourse(course){
+            
+            if(course.value === 'pipes'){
+                localStorage.setItem('course', '1'); // localStorage course value
+                course.style.backgroundColor = 'white';
+               
+            }
+            else if(course.value === 'probability'){
+                localStorage.setItem('course', '2'); // localStorage course value
+                course.style.backgroundColor = 'white';
+                
+            }
+            else if(course.value === 'ages'){
+                localStorage.setItem('course', '3'); // localStorage course value
+                course.style.backgroundColor = 'white';
+                
+            }
+            else if(course.value === 'profitloss'){
+                localStorage.setItem('course', '4'); // localStorage course value
+                course.style.backgroundColor = 'white';
+                
+            }
+        }
+
+    </script>
+
+    
+</body>
+</html>

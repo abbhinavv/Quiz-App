@@ -1,0 +1,127 @@
+*{ /* Universal Selector */
+    margin:0;
+    padding:0;
+    font-family:'Poppins' , 'sans-serif';
+    box-sizing: border-box;
+}
+
+body{
+    background-color:rgb(23,183,228);
+}
+
+.app{ /* App container */
+    background-color: #fff;
+    width:90%;
+    max-width:600px;
+    margin:50px auto ;
+    border-radius: 10px;
+    padding:30px;
+}
+
+.app .title{ /* Title */
+    text-align:center;
+    font-weight: 600;
+    font-size:x-large;  
+}
+
+.time-score{ /* Timer container */
+    display:flex;
+    flex-direction: row;
+    justify-content:space-between;
+    flex-wrap: nowrap;
+    padding:.5rem 0;
+}
+
+.time-score #timer{ /* Timer styling */
+    font-size:xx-large;
+    font-weight:bolder;
+    color:rgb(23,183,228);
+    border-radius: 50%;
+    border : solid 2px rgb(23,183,228);
+    padding:.5rem;
+}
+
+.time-score #score{  /* Score styling */
+    font-size:xx-large;
+    font-weight:light;
+    padding:.8rem;
+}
+
+.quiz fieldset{
+    border-radius: 10px;
+}
+
+.quiz fieldset legend{ /* Fiedset legend styling */ 
+    margin:0 auto;
+    border:solid 2px rgb(23,183,228);
+    padding:1em;
+    border-radius: 50%;
+    color:rgb(23,183,228);
+    font-size:large;
+}
+
+.quiz{
+    padding:.5em 0;
+}
+
+.quiz h2{
+    font-size: 18px;
+    color:rgb(23,183,228);
+    font-weight: 600;
+}
+
+#question{ /* Question styling */
+    padding:1em;
+    font-weight: 400;
+    font-size:large;
+}
+
+#answer-buttons{
+    padding:.5rem;
+}
+
+.btn{ /* button styling */
+    background-color: #fff;
+    color:rgb(23,183,228);
+    font-weight:500;
+    width:100%;
+    border: solid 1px rgb(23,183,228);
+    padding: 10px;
+    margin:10px 0;
+    text-align: left;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn:hover:not([disabled]){ /* not disabled button */
+    background-color: rgb(23,183,228);
+    color:#fff;
+}
+
+.btn:disabled{ /* duisabled button */
+    cursor:no-drop;
+}
+
+#next-btn{  /* Next button styling */
+    background-color:rgb(23,183,228);
+    color:#fff;
+    font-weight:500;
+    width:150px;
+    border: 0;
+    padding:10px;
+    margin:20px auto ;
+    border-radius:4px;
+    cursor:pointer;
+    display:none;
+    text-align: center;
+}
+
+
+.correct{   /* if answer is correct */
+    background-color: #9aeabc;
+}
+
+.incorrect{  /* when answer is incorrect */
+    background-color: #ff9393;
+}

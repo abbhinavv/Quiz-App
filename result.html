@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./style2.css">
+    <style>
+        /* Styling of classes of result and buttons*/
+        #result-content{
+            line-height: 2.5rem;;
+        }
+        #result-content span{
+            font-weight: 700;
+        }
+        .btn-class{
+            display: flex;
+            justify-content: space-around;
+        }
+        .btn{
+        width:20%;
+        margin:1em 1em;
+        border:solid 2.5px rgb(23, 183, 228);
+        border-radius: 50px;
+        cursor:pointer;
+        padding:10px;
+        background-color: rgb(180, 227, 246);
+        }
+        .btn:hover{
+            color:#fff;
+            background-color: rgb(23, 183, 228);
+        }
+
+        .container{
+            margin-top:2.5em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container layout">
+        <h1>Quiz Result</h1>
+        <div id="result-content"> <!-- Result is shown with their name,score,time taken,correct and percentage obtained-->
+            <div> <span id="user"></span> your result is:</div>
+            <div> Total time taken: <span id="time"></span> seconds</div>
+            <div> Total question: <span id="total"></span></div>
+            <div> Attempt: <span id="attempt"></span></div>
+            <div> Correct: <span id="correct"></span></div>
+            <div> Wrong:   <span id="wrong"></span></div>
+            <div> Percentage: <span id="percentage"></span>%</div>
+
+            <div class="btn-class">
+                <button class="btn" type="button" onclick="homepage()">Go To Home</button> <!-- Go to home button-->
+                <button class="btn" type="button" onclick="startAgain()">Start Again</button> <!-- Start again button-->
+            </div>
+        </div>
+    </div>
+    
+    
+    
+
+    <script>
+
+        window.onload = function(){ // Whenever this page loads this gets executed 
+
+        // Getting values from localStorage    
+        var total = localStorage.getItem('total') ;
+        let time = localStorage.getItem('time');
+        var score = localStorage.getItem('score'); 
+        var username = localStorage.getItem('name');
+        let count = localStorage.getItem('attempt');
+
+        
+        // Updating values in HTML using DOM
+        let resultElement = document.getElementById("result-content");
+        document.getElementById('user').innerHTML = username;
+        document.getElementById('time').innerHTML = time;
+        document.getElementById('total').innerHTML = total;
+        document.getElementById('attempt').innerHTML = count;
+        document.getElementById('correct').innerHTML = score;
+        document.getElementById('wrong').innerHTML = count-score;
+        document.getElementById('percentage').innerHTML = score*10;
+        }
+
+        // To direct to homepage
+        function homepage(){
+            window.open("./index.html","_self");
+        }
+
+        // To start again
+        function startAgain(){
+            window.open("./quiz.html","_self");
+        }
+    </script>
+
+
+</body>
+</html>

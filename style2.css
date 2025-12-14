@@ -1,0 +1,98 @@
+/* To style the index page  */
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:Verdana , sans-serif;
+}
+
+.layout{
+    width:75%;
+    margin:5vh auto;
+    
+}
+.container{ /* Container of testbook logo input and category and enter button */
+    margin:0 auto;
+    text-align:center;
+    border:solid 1.5px #bcb9b9;
+    padding:0 5%;
+    border-radius: 10px;
+    padding-top:1em;
+}
+
+.img-container{ /* Image container */
+    margin:0px auto;
+}
+
+.container h1{
+    color:rgb(24, 148, 183);
+    font-weight: 500;
+}
+
+.user-info{  /* user info styling */
+    padding:25px 0;
+    line-height:3.5em;
+}
+
+.user-info h3{
+    color:#1d1c1cca;
+    
+}
+
+.user-name{  /* Input area */
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding:0 7%;
+}
+
+.user-name input{ /* Input area */
+    width:70%;
+    border:solid 1px #bcb9b9;
+    padding:0.7em;
+    padding-left:1.5em;
+    border-radius: 10px;
+    font-weight: 400;
+}
+
+.user-name input:focus{ /* When input is on focus */
+    border:solid 1.5px rgb(23,183,228);
+    outline:0;
+}
+
+.user-name button{
+    width:15%;
+    background-color: aliceblue;
+    border: solid 1px rgb(23,183,228);
+    border-radius: 5px;
+    cursor:pointer;
+    font-weight: 600;
+    color:rgb(23, 183, 228);
+}
+
+.user-name button:hover{ /* button hovering */
+    color:  aliceblue ;
+    background-color: rgb(23,183,228);
+    border: solid 1px rgb(23,183,228);
+}
+
+.categories{    /* Categories styling */
+    padding:1em 0;
+    line-height: 2.5em;
+}
+ 
+.categories button{ /* button styling */
+    width:40%;
+    margin:1em 1em;
+    border:solid 2.5px rgb(23, 183, 228);
+    border-radius: 10px;
+    cursor:pointer;
+    padding:10px;
+    background-color: rgb(180, 227, 246);
+}   
+
+.categories button:hover{ /* hovering on categories button */
+    color:#fff;
+    background-color: rgb(23, 183, 228);
+}
+
